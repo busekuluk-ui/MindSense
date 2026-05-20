@@ -1,0 +1,33 @@
+# MindSense
+
+## About the Project
+MindSense is a human-centered AI system designed to analyze emotional tendencies, fatigue, focus level and behavioral patterns using computer vision, voice analysis and biometric data.
+
+## Goals
+- Fatigue detection
+- Focus tracking
+- Emotional tendency analysis
+- Behavioral pattern recognition
+- Smart wearable integration
+
+## Technologies
+- Python
+- OpenCV
+- MediaPipe
+- TensorFlow
+- Pandas
+
+## Features
+- Eye tracking
+- Drowsiness detection
+- Focus analysis
+- Emotion recognition
+- Smartwatch data integration
+
+## Future Plans
+- Multimodal AI system
+- Real-time behavioral analysis
+- Personalized emotional pattern tracking
+
+## Author
+Buse Külük
